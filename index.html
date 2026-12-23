@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#171923">
+<title>沈宁哲的晚餐邀约</title>
+<style>
+:root{--bg:#10121a;--panel:#1b1e2a;--panel2:#242838;--ink:#f1f0ed;--muted:#969bad;--red:#d96a70;--blue:#7ca5d8;--line:#34394b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#34394b 0,#171923 44%,#0c0e14 100%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh;display:flex;justify-content:center;align-items:center;padding:18px}
+.phone{width:min(100%,420px);height:min(860px,calc(100dvh - 36px));min-height:620px;background:#11141d;border:1px solid #505568;border-radius:34px;box-shadow:0 24px 80px #0009;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.status{height:38px;padding:10px 23px 0;display:flex;justify-content:space-between;font-size:12px;color:#d9dbe4;letter-spacing:.3px;flex-shrink:0}
+.topbar{padding:12px 20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;background:#191d28}
+.brand{font-size:13px;letter-spacing:2px;color:#aeb4c5}.clock{font-variant-numeric:tabular-nums;color:#d5d8e2;font-size:12px}
+.screen{flex:1;overflow:auto;position:relative}
+.home{padding:24px 22px 28px;background:linear-gradient(160deg,#232a3a,#151923 56%,#171923);height:100%}
+.date{font-size:12px;color:#b4bdcf;letter-spacing:1px}.greeting{font-size:27px;font-weight:650;margin:8px 0 5px}.sub{font-size:12px;color:#9ca5b9}
+.widget{margin:24px 0 26px;background:linear-gradient(120deg,#333c50,#242b3b);border:1px solid #4a5369;border-radius:18px;padding:16px}
+.widget small{color:#aebbd1;letter-spacing:1px}.widget strong{display:block;font-size:17px;margin:7px 0}.widget p{font-size:12px;color:#c1c8d6;margin:0;line-height:1.6}
+.appgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 12px}
+.app{border:0;background:none;color:var(--ink);padding:0;display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;font:inherit}
+.appicon{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:25px;box-shadow:inset 0 1px 0 #ffffff35,0 7px 16px #0004}
+.app span:last-child{font-size:11px;color:#d1d4de}
+.chatIcon{background:linear-gradient(145deg,#79bba6,#387e76)}.mailIcon{background:linear-gradient(145deg,#e5a36d,#a65a4b)}.photoIcon{background:linear-gradient(145deg,#a78ed0,#62548d)}.musicIcon{background:linear-gradient(145deg,#d47e91,#8c486b)}.notesIcon{background:linear-gradient(145deg,#e5d58a,#9d8c48)}.mapIcon{background:linear-gradient(145deg,#83a9c6,#476b85)}.bankIcon{background:linear-gradient(145deg,#b5a68d,#6f6557)}.weatherIcon{background:linear-gradient(145deg,#8a9bc5,#4a5c8a)}
+.dock{position:absolute;bottom:13px;left:18px;right:18px;padding:12px 18px;background:#ffffff12;border:1px solid #ffffff1c;border-radius:22px;display:flex;justify-content:space-around;backdrop-filter:blur(14px);font-size:22px}
+.chat{height:100%;display:flex;flex-direction:column;background:linear-gradient(#202635,#171b26)}
+.chathead{padding:12px 16px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:#1c2230}
+.back{background:none;border:0;color:#dce1ed;font-size:22px;padding:0 5px;cursor:pointer}
+.avatar{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#a64d59,#422b3d);font-size:18px}
+.person{font-size:14px;font-weight:600}.online{font-size:10px;color:#a3aabd;margin-top:3px}
+.messages{flex:1;overflow:auto;padding:18px 13px 12px;display:flex;flex-direction:column;gap:12px}
+.day{text-align:center;color:#7f879a;font-size:10px;margin:4px 0 7px}
+.msgrow{display:flex;align-items:flex-end;gap:7px}.msgrow.me{justify-content:flex-end}.bubble{max-width:79%;padding:11px 13px;border-radius:16px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.them .bubble{background:#303748;border:1px solid #41495c;border-bottom-left-radius:5px}.me .bubble{background:#557e77;color:#f6fffb;border-bottom-right-radius:5px}
+.time{font-size:9px;color:#788196;margin:0 3px 3px}.narration{align-self:center;max-width:90%;font-size:10px;line-height:1.6;color:#858b99;text-align:center;padding:2px 8px;margin:1px 0}
+.choices{padding:12px 13px 17px;border-top:1px solid var(--line);background:#191e2a;display:flex;flex-direction:column;gap:8px}
+.choice{width:100%;text-align:left;border:1px solid #495268;background:#272e3e;color:#f0f0ed;border-radius:13px;padding:12px 14px;font-size:13px;line-height:1.45;cursor:pointer;transition:.15s}
+.choice:active{transform:scale(.985);background:#374256}.choice.danger{border-color:#76515b}.choice.flirt{border-color:#8a657b}
+.footerhint{font-size:10px;color:#7f879a;text-align:center;padding-top:2px}
+.modal{position:absolute;inset:0;background:#090b11d9;display:none;align-items:center;justify-content:center;padding:24px;z-index:5}
+.modal.show{display:flex}.modalbox{width:100%;max-width:330px;background:#242a39;border:1px solid #555e73;border-radius:20px;padding:20px;text-align:center}
+.modalbox h3{margin:0 0 10px;font-size:17px}.modalbox p{font-size:12px;line-height:1.7;color:#c3c9d5}.modalbox button{margin-top:10px;border:0;background:#627f82;color:white;border-radius:12px;padding:10px 20px}
+.gallery{padding:18px}.gallery h2{font-size:19px;margin:5px 0}.gallery p{font-size:11px;color:var(--muted);line-height:1.6}.endinglist{display:flex;flex-direction:column;gap:9px;margin-top:16px}
+.endcard{padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:#222838;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.endcard.lock{opacity:.6}.endname{font-size:13px}.endtype{font-size:10px;color:#a2aabd;margin-top:4px}.locktext{font-size:11px;color:#9098aa;white-space:nowrap}
+.enddetail{margin-top:16px;padding:15px;background:#252c3c;border-radius:14px;border:1px solid #485269}.enddetail h3{margin:0 0 8px;font-size:16px}.enddetail p{color:#cbd0dc;font-size:12px;line-height:1.8}
+.smallbtn{border:1px solid #59647a;background:#30394b;color:#dce3ef;padding:9px 12px;border-radius:10px;font-size:11px}
+.hidden{display:none!important}
+@media(max-height:700px){.phone{height:calc(100dvh - 14px);min-height:0}.home{padding-top:17px}.widget{margin:17px 0}.appgrid{gap:15px 10px}.appicon{width:48px;height:48px}}
+</style></head>
+<body>
+<div class="phone">
+ <div class="status"><span id="statusTime">21:17</span><span>▮▮▮　Wi-Fi　▰</span></div>
+ <div class="topbar"><span class="brand" onclick="openGallery()" style="cursor:pointer">N. PHONE / 个人设备 · 档案</span><span class="clock" id="topClock">雨夜 · A市</span></div>
+ <main class="screen" id="screen">
+  <section class="home" id="home">
+   <div class="date">FRIDAY　·　23:17　·　RAIN</div>
+   <div class="greeting">晚上好，沈先生。</div><div class="sub">今晚的行程尚未得到某位陆警官的批准。</div>
+   <div class="widget"><small>今日提醒</small><strong>别把工作带进晚餐。</strong><p>系统检测到：你已经打开陆淮序的聊天窗口 6 次。<br>建议：至少想好一个像样的开场白。</p></div>
+   <div class="appgrid">
+    <button class="app" onclick="openChat()"><span class="appicon chatIcon">☏</span><span>聊天</span></button>
+    <button class="app" onclick="toast('未读邮件：公关部提醒您不要再点赞奇怪的同人内容。')"><span class="appicon mailIcon">✉</span><span>邮件</span></button>
+    <button class="app" onclick="toast('相册已隐藏 3 张偷拍的陆警官背影。')"><span class="appicon photoIcon">▧</span><span>相册</span></button>
+    <button class="app" onclick="toast('最近播放：《雨一直下》；播放次数：17。')"><span class="appicon musicIcon">♫</span><span>音乐</span></button>
+    <button class="app" onclick="toast('备忘录：晚餐。不要谈生意。不要惹他生气。尽量。')"><span class="appicon notesIcon">▤</span><span>备忘录</span></button>
+    <button class="app" onclick="toast('地图：陆淮序公寓。你当然知道怎么走。')"><span class="appicon mapIcon">⌖</span><span>地图</span></button>
+    <button class="app" onclick="toast('账户余额充足。情商余额：无法查询。')"><span class="appicon bankIcon">￥</span><span>银行</span></button>
+    <button class="app" onclick="toast('A市：暴雨预警。适合制造偶遇，不适合制造车祸。')"><span class="appicon weatherIcon">☂</span><span>天气</span></button>
+   </div>
+   <div class="dock"><span>☎</span><span>◉</span><span>▣</span><span>⚙</span></div>
+  </section>
+  <section class="chat hidden" id="chat">
+   <div class="chathead"><button class="back" onclick="goHome()">‹</button><div class="avatar">陆</div><div><div class="person">陆淮序</div><div class="online" id="presence">在线 · 未读消息 0</div></div><div style="margin-left:auto;color:#9aa4b9">⋯</div></div>
+   <div class="messages" id="messages"><div class="day">今天 23:17</div></div>
+   <div class="choices" id="choices"><div class="footerhint">你先开口。他不会主动找你。</div></div>
+  </section>
+  <section class="gallery hidden" id="gallery">
+   <button class="smallbtn" onclick="goHome()">‹ 返回桌面</button>
+   <h2>聊天记录备份 / 结局档案</h2><p>你们的关系没有标准答案。系统只负责记录，不负责评价。<br>未解锁的结局会以“结局几”显示。</p>
+   <div class="endinglist" id="endingList"></div>
+   <div class="enddetail hidden" id="endDetail"></div>
+  </section>
+ </main>
+ <div class="modal" id="modal"><div class="modalbox"><h3 id="modalTitle"></h3><p id="modalText"></p><button onclick="closeModal()">知道了</button></div></div>
+</div>
+<script>
+const endings=[
+ {id:1,name:"准时赴约",type:"好结局",desc:"陆淮序答应了晚餐。地点由他选，时间由他定。你对此没有意见——至少今晚没有。"},
+ {id:2,name:"顺路而已",type:"暧昧结局",desc:"他答应出来，但坚持只是顺路吃一顿。你没有拆穿他特意换掉的领带。"},
+ {id:3,name:"礼貌性拒绝",type:"普通结局",desc:"“今晚没空。”他拒绝得很礼貌，礼貌得像在给一份文件盖章。"},
+ {id:4,name:"已读不回",type:"坏结局",desc:"消息停在已读。你盯着屏幕，第一次觉得科技发展得不够快。"},
+ {id:5,name:"陆警官的耐心",type:"坏结局",desc:"你成功把一顿晚饭聊成了审讯。陆淮序让你有事去警局说。"},
+ {id:6,name:"拉黑预备役",type:"糟糕结局",desc:"他发来一句“沈宁哲，你是不是有病”，然后安静了。你决定把这句话当作今晚最亲密的交流。"},
+ {id:7,name:"这算约会吗",type:"隐藏结局",desc:"他问你是不是在约他。你说是。他沉默片刻，回了一个地址。你赢得很安静。"},
+ {id:8,name:"Meta：玩家请自重",type:"隐藏结局",desc:"陆淮序突然问：你是不是觉得只要反复读档，我就会答应？屏幕另一端的你，第一次被角色本人点名。"},
+ {id:9,name:"公关危机",type:"隐藏结局",desc:"你发错了聊天窗口。公关部、法务部和陆淮序同时收到了你的邀约。今晚注定很热闹。"}
+];
+let unlocked=JSON.parse(localStorage.getItem("sl_dinner_endings")||"[]");
+let state={}, node="start", turn=0;
+const $=id=>document.getElementById(id);
+function toast(t){$("modalTitle").textContent="手机通知";$("modalText").textContent=t;$("modal").classList.add("show")}
+function closeModal(){$("modal").classList.remove("show")}
+function goHome(){$("chat").classList.add("hidden");$("gallery").classList.add("hidden");$("home").classList.remove("hidden")}
+function openGallery(){$("home").classList.add("hidden");$("chat").classList.add("hidden");$("gallery").classList.remove("hidden");renderGallery()}
+function openChat(){ $("home").classList.add("hidden");$("gallery").classList.add("hidden");$("chat").classList.remove("hidden"); if(!turn) renderNode("start");}
+function addMsg(who,txt){String(txt).split("\\n").filter(Boolean).forEach(line=>{line=line.replace(/^陆淮序：?\\s*/,"");let row=document.createElement("div");row.className="msgrow "+(who==="me"?"me":"them");let b=document.createElement("div");b.className="bubble";b.textContent=line;row.appendChild(b);$("messages").appendChild(row)});$("messages").scrollTop=$("messages").scrollHeight}
+function addNarration(txt){if(!txt)return;let n=document.createElement("div");n.className="narration";n.textContent=txt;$("messages").appendChild(n);$("messages").scrollTop=$("messages").scrollHeight}
+function renderNode(key){
+ node=key;const c=$("choices");c.innerHTML="";
+ const n=story[key]; if(!n)return;
+ if(n.day){let d=document.createElement("div");d.className="day";d.textContent=n.day;$("messages").appendChild(d)}
+ if(n.note)addNarration(n.note);if(responseOverride)addMsg("them",responseOverride);else if(n.reply)addMsg("them",n.reply);
+ n.options.forEach(o=>{let b=document.createElement("button");b.className="choice "+(o.kind||"");b.textContent=o.text;b.onclick=()=>choose(o);c.appendChild(b)});
+}
+function choose(o){addMsg("me",o.text);Object.keys(o.add||{}).forEach(k=>state[k]=(state[k]||0)+o.add[k]);turn++;if(o.end){finish(o.end);return}renderNode(o.next)}
+function finish(id){const e=endings.find(x=>x.id===id);if(!unlocked.includes(id)){unlocked.push(id);localStorage.setItem("sl_dinner_endings",JSON.stringify(unlocked))}
+ addMsg("them",e.desc);$("choices").innerHTML="";let b=document.createElement("button");b.className="choice";b.textContent="查看结局档案";b.onclick=()=>openGallery();$("choices").appendChild(b);
+ let r=document.createElement("button");r.className="choice";r.textContent="重新开始";r.onclick=restart;$("choices").appendChild(r);
+}
+function restart(){state={};turn=0;$("messages").innerHTML='<div class="day">今天 23:17</div>';renderNode("start")}
+function renderGallery(){
+ $("endingList").innerHTML="";$("endDetail").classList.add("hidden");
+ endings.forEach(e=>{let ok=unlocked.includes(e.id),d=document.createElement("div");d.className="endcard "+(!ok?"lock":"");let left=document.createElement("div"),name=document.createElement("div"),type=document.createElement("div");name.className="endname";name.textContent=ok?`结局${e.id} · ${e.name}`:`结局${e.id}`;type.className="endtype";type.textContent=ok?e.type:"尚未解锁";left.append(name,type);let right=document.createElement("span");right.className="locktext";right.textContent=ok?"已收录":"？？？";d.append(left,right);if(ok)d.onclick=()=>showEnd(e);$("endingList").appendChild(d)});
+ let p=document.createElement("p");p.textContent=`已收录 ${unlocked.length} / ${endings.length} 个结局`;$("endingList").appendChild(p)
+}
+function showEnd(e){let d=$("endDetail");d.classList.remove("hidden");d.innerHTML="";let h=document.createElement("h3");h.textContent=`结局${e.id} · ${e.name}`;let p=document.createElement("p");p.textContent=e.desc;d.append(h,p)}
+const story={
+ start:{note:"消息发送成功。对方正在查看。",options:[
+  {text:"今晚有空吗？请你吃饭。",reaction:"「请我吃饭？」陆淮序回得很快。「沈总今天这么有闲情？」",next:"reply1",add:{polite:1}},
+  {text:"陆警官，出来吃饭。命令。",reaction:"「你在命令谁？」陆淮序发来一个句号。「要不要我提醒你我的职业？」",next:"reply1",add:{push:1}},
+  {text:"我订了你常去的那家店。缺一个人。",reaction:"「你倒是记得清楚。」陆淮序停了一会儿。「位置别订太偏。」",next:"reply1",add:{thought:1},kind:"flirt"},
+  {text:"想见你。吃饭只是借口。",reaction:"「……你今晚倒是直白。」陆淮序没有立刻接话。",next:"reply1",add:{flirt:2},kind:"flirt"}
+ ]},
+ reply1:{day:"消息已发送 · 23:18",reply:"？\n沈总这么晚还没睡，是集团快倒闭了？",options:[
+  {text:"没有。只是突然想起你。",reaction:"「我是不是还得谢谢你想起我？」",next:"reply2",add:{flirt:2},kind:"flirt"},
+  {text:"倒闭了就去你家楼下摆摊。",reaction:"「你先考虑一下城管。」",next:"reply2",add:{push:2}},
+  {text:"你这么关心我，我会误会的。",reaction:"「那你最好别误会。」",next:"reply2",add:{flirt:1},kind:"flirt"},
+  {text:"你先别说话，我在组织语言。",reaction:"「慢慢组织。我看看能不能等到天亮。」",next:"reply2",add:{odd:1}},
+  {text:"不急，你忙完再回。",end:4,add:{polite:1}}
+ ]},
+ reply2:{note:"对方的回复间隔了两分钟。",reply:"你最好组织出一句正常的。\n我明早有事。",options:[
+  {text:"那就吃个简短的晚饭，我送你回来。",reaction:"「送我回来？」他似乎只注意到了后半句。「我有车。」",next:"reply3",add:{thought:2}},
+  {text:"我可以等你。多久都行。",reaction:"「别把这种话说得像在等一个项目审批。」",next:"reply3",add:{flirt:2},kind:"flirt"},
+  {text:"明早的事可以取消。",reaction:"「沈总，别人明早也要上班。」",next:"reply3",add:{push:3}},
+  {text:"我已经在你楼下了。骗你的。暂时。",reaction:"「你最好一直待在‘暂时’这个阶段。」",next:"reply3",add:{odd:2}}
+ ]},
+ reply3:{note:"屏幕上方显示：对方正在输入……",reply:"你今晚说话很奇怪。\n到底想干什么？",options:[
+  {text:"想和你单独吃顿饭。就我们两个。",reaction:"「你说得好像还有第三个人会来。」",next:"reply4",add:{flirt:2},kind:"flirt"},
+  {text:"有份文件想当面给你。",reaction:"「文件可以寄。你应该知道快递怎么用。」",next:"reply4",add:{polite:1}},
+  {text:"想看看你是不是也有一点想我。",reaction:"「你这问题问得很没有必要。」",next:"reply4",add:{flirt:3},kind:"flirt"},
+  {text:"想确认一下警局食堂是不是比你家冰箱丰富。",reaction:"「你对我家冰箱有什么意见？」",next:"reply4",add:{odd:2}}
+ ]},
+ reply4:{note:"雨声敲在窗沿。聊天框安静下来。",reply:"沈宁哲。\n我再给你一次机会，好好说。",options:[
+  {text:"那就周五七点，我订好位置。你来就行。",end:1,add:{thought:3}},
+  {text:"我想约你。不是谈生意，也不是顺路。",end:7,add:{flirt:3}},
+  {text:"行，不逗你了。你不想来就算了。",end:3,add:{polite:2}},
+  {text:"你不来，我就把你上次落在我车上的东西寄到警局。",end:5,add:{push:3}},
+  {text:"我想你了。这个理由够不够？",end:2,add:{flirt:3},kind:"flirt"},
+  {text:"你是不是忘了我有你家门禁密码？",end:6,add:{odd:3},kind:"danger"},
+  {text:"等等，我是不是把这段话发进了集团工作群？",end:9,add:{odd:4},kind:"danger"}
+ ]}
+};
+const originalChoose=choose;
+function choose(o){
+ addMsg("me",o.text);Object.keys(o.add||{}).forEach(k=>state[k]=(state[k]||0)+o.add[k]);turn++;
+ if(o.note)addNarration(o.note);
+ if(o.end){
+   let ending=o.end;
+   // Earlier choices now meaningfully shape the final result, not just the final button.
+   if(ending===1 && state.push>=4) ending=5;
+   else if(ending===1 && state.flirt>=5 && state.thought>=2) ending=7;
+   else if(ending===2 && state.push>=3) ending=6;
+   else if(ending===3 && state.thought>=3 && state.polite>=2) ending=1;
+   finish(ending);return
+ }
+ if(o.next==="reply4" && state.odd>=4){finish(8);return}
+ renderNode(o.next,o.reaction||null)
+}
+$("topClock").addEventListener("click",()=>openGallery());
+$("topbar")?.addEventListener?.("click",()=>{});
+</script>
+</body></html>
